@@ -1,0 +1,16 @@
+track_id,ours_kmh,library_kmh,video,difference_kmh
+11,55.9,27,traffic_video,-28.9
+7,47.0,22,traffic_video,-25.0
+10,47.4,35,traffic_video,-12.4
+17,38.0,18,traffic_video,-20.0
+15,56.1,16,traffic_video,-40.1
+16,79.5,26,traffic_video,-53.5
+25,46.3,22,traffic_video,-24.3
+18,65.5,13,traffic_video,-52.5
+40,37.8,19,traffic_video,-18.8
+27,58.0,21,traffic_video,-37.0
+3,134.0,148,vehicles.mp4,14.0
+5,139.1,123,vehicles.mp4,-16.1
+4,123.6,19,vehicles.mp4,-104.6
+7,115.3,9,vehicles.mp4,-106.3
+26,84.4,20,vehicles.mp4,-64.4

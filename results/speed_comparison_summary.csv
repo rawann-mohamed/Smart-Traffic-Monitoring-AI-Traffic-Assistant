@@ -1,0 +1,5 @@
+video,method,vehicles,mean_kmh,median_kmh,min_kmh,max_kmh,std_kmh
+traffic_video,Ours (two lines),11,55.2,55.9,37.8,79.5,14.0
+traffic_video,YOLO SpeedEstimator,55,39.3,35.0,1.0,122.0,28.2
+vehicles.mp4,Ours (two lines),5,119.3,123.6,84.4,139.1,21.6
+vehicles.mp4,YOLO SpeedEstimator,7,67.0,36.0,9.0,148.0,58.8

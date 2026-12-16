@@ -1,0 +1,7 @@
+video,track_id,vehicle_type,speed_kmh,violation,speed_limit,plate,ocr_conf
+vehicles.mp4 (YOLO SpeedEstimator),3,car,181,True,80,,
+vehicles.mp4 (YOLO SpeedEstimator),2,truck,130,True,80,,
+vehicles.mp4 (YOLO SpeedEstimator),5,car,146,True,80,,
+vehicles.mp4 (YOLO SpeedEstimator),4,car,17,False,80,,
+vehicles.mp4 (YOLO SpeedEstimator),6,car,9,False,80,,
+vehicles.mp4 (YOLO SpeedEstimator),9,truck,23,False,80,,
